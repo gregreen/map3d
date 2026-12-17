@@ -302,6 +302,10 @@ pre {
 
 /* Overview page: the section headings outrank the video captions below them,
    which the browser's default heading scale would otherwise invert. */
+.page-expo .page-header {
+  text-align: center;
+}
+
 .page-expo .page-header h1 {
   font-size: 1.9rem;
 }
